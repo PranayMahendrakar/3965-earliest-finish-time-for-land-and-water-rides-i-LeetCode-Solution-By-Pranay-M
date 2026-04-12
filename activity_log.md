@@ -6,3 +6,4 @@
 - [2026-04-12T20:34:55Z] docs: update README with usage examples
 - [2026-04-12T11:02:27Z] fix: resolve edge case in input validation
 - [2026-04-12T18:28:12Z] fix: handle null pointer exception
+- [2026-04-12T22:29:53Z] docs: update README with usage examples
