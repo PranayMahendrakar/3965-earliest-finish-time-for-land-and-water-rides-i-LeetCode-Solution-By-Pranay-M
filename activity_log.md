@@ -4,3 +4,4 @@
 - [2026-04-12T13:06:03Z] perf: optimize loop for better performance
 - [2026-04-12T17:25:33Z] refactor: clean up unused imports
 - [2026-04-12T20:34:55Z] docs: update README with usage examples
+- [2026-04-12T11:02:27Z] fix: resolve edge case in input validation
